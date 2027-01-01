@@ -4,8 +4,7 @@ using HarmonyLib;
 
 namespace Manipulador;
 
-[BepInPlugin("com.manipulador.mod", "Manipulador", "0.1.0")]
-[BepInProcess("Among Us.exe")]
+[BepInPlugin("com.manipulador.mod", "Manipulador", "0.1.1")]
 public class ManipuladorPlugin : BasePlugin
 {
     public static ManipuladorPlugin Instance;
