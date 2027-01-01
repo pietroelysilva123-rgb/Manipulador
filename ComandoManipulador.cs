@@ -16,6 +16,7 @@ public static class ComandoManipulador
 
         ManipuladorState.Ativo = txt.EndsWith(" on");
         __instance.freeChatField.textArea.Clear();
+        __instance.AddChatWarning(ManipuladorState.Ativo ? "Manipulador ligado" : "Manipulador desligado");
         return false; // não envia o comando no chat
     }
 }
